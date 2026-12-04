@@ -1,17 +1,17 @@
 {
  "season": 2026,
- "builtAt": "2026-12-03T16:43:00.652Z",
- "throughWeek": 12,
+ "builtAt": "2026-12-04T22:03:13.201Z",
+ "throughWeek": 13,
  "teamCount": 32,
  "sourceNote": "nflverse play-by-play + FTN charting",
  "sources": {
   "pbp": {
    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-   "plays": 21900
+   "plays": 22017
   },
   "ftn": {
    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.csv",
-   "matchedPlays": 21900
+   "matchedPlays": 22017
   },
   "participation": {
    "missing": true
@@ -33,7 +33,7 @@
     "paRank": 31,
     "motionRank": 9,
     "screenRank": 25,
-    "shotgunRank": 16,
+    "shotgunRank": 17,
     "identity": "balanced, mixed gun/under-center"
    },
    "def": {
@@ -309,11 +309,11 @@
     "screen": 0.04954954954954955,
     "personnel": null,
     "proeRank": 5,
-    "paRank": 8,
+    "paRank": 9,
     "motionRank": 23,
     "screenRank": 29,
     "shotgunRank": 14,
-    "identity": "balanced, mixed gun/under-center, play-action heavy"
+    "identity": "balanced, mixed gun/under-center"
    },
    "def": {
     "blitz": 0.2895927601809955,
@@ -405,7 +405,7 @@
     "paRank": 15,
     "motionRank": 31,
     "screenRank": 30,
-    "shotgunRank": 17,
+    "shotgunRank": 18,
     "identity": "balanced, mixed gun/under-center"
    },
    "def": {
@@ -463,7 +463,7 @@
     "motion": 0.5778120184899846,
     "screen": 0.1111111111111111,
     "personnel": null,
-    "proeRank": 18,
+    "proeRank": 17,
     "paRank": 18,
     "motionRank": 15,
     "screenRank": 6,
@@ -484,32 +484,32 @@
    }
   },
   "KC": {
-   "n": 666,
+   "n": 732,
    "off": {
-    "passRate": 0.5975975975975976,
-    "proe": 0.052792628383817694,
-    "shotgun": 0.6066066066066066,
-    "noHuddle": 0.013513513513513514,
-    "pa": 0.2889447236180904,
-    "motion": 0.56006006006006,
-    "screen": 0.15577889447236182,
+    "passRate": 0.6038251366120219,
+    "proe": 0.05363016060675631,
+    "shotgun": 0.6188524590163934,
+    "noHuddle": 0.01366120218579235,
+    "pa": 0.2850678733031674,
+    "motion": 0.5601092896174863,
+    "screen": 0.15610859728506787,
     "personnel": null,
     "proeRank": 2,
     "paRank": 4,
     "motionRank": 19,
     "screenRank": 1,
-    "shotgunRank": 18,
+    "shotgunRank": 16,
     "identity": "pass-first, mixed gun/under-center, play-action heavy, screen-heavy"
    },
    "def": {
-    "blitz": 0.2736077481840194,
-    "rushers": 4.343825665859564,
-    "box": 6.330422125181951,
+    "blitz": 0.2727272727272727,
+    "rushers": 4.343181818181818,
+    "box": 6.350948509485095,
     "man": null,
     "coverage": null,
     "dl": null,
     "blitzRank": 21,
-    "boxRank": 19,
+    "boxRank": 17,
     "front": null,
     "identity": "mid-pack blitz rate"
    }
@@ -528,7 +528,7 @@
     "proeRank": 10,
     "paRank": 2,
     "motionRank": 25,
-    "screenRank": 9,
+    "screenRank": 10,
     "shotgunRank": 20,
     "identity": "balanced, mixed gun/under-center, play-action heavy"
    },
@@ -664,7 +664,7 @@
     "coverage": null,
     "dl": null,
     "blitzRank": 27,
-    "boxRank": 17,
+    "boxRank": 18,
     "front": null,
     "identity": "four-man rush"
    }
@@ -725,7 +725,7 @@
     "man": null,
     "coverage": null,
     "dl": null,
-    "blitzRank": 22,
+    "blitzRank": 20,
     "boxRank": 20,
     "front": null,
     "identity": "mid-pack blitz rate"
@@ -757,7 +757,7 @@
     "coverage": null,
     "dl": null,
     "blitzRank": 5,
-    "boxRank": 18,
+    "boxRank": 19,
     "front": null,
     "identity": "blitz-heavy"
    }
@@ -825,31 +825,31 @@
    }
   },
   "LAR": {
-   "n": 735,
+   "n": 786,
    "off": {
-    "passRate": 0.5659863945578232,
-    "proe": -0.008139354543012827,
-    "shotgun": 0.47210884353741495,
-    "noHuddle": 0.08843537414965986,
-    "pa": 0.25961538461538464,
-    "motion": 0.708843537414966,
-    "screen": 0.10096153846153846,
+    "passRate": 0.5636132315521628,
+    "proe": -0.01464522835199008,
+    "shotgun": 0.4770992366412214,
+    "noHuddle": 0.0916030534351145,
+    "pa": 0.26410835214446954,
+    "motion": 0.7137404580152672,
+    "screen": 0.1038374717832957,
     "personnel": null,
-    "proeRank": 17,
-    "paRank": 9,
+    "proeRank": 18,
+    "paRank": 8,
     "motionRank": 3,
-    "screenRank": 10,
+    "screenRank": 9,
     "shotgunRank": 30,
-    "identity": "balanced, under-center, motion-heavy"
+    "identity": "balanced, under-center, play-action heavy, motion-heavy"
    },
    "def": {
-    "blitz": 0.2782152230971129,
-    "rushers": 4.3412073490813645,
-    "box": 6.326892109500805,
+    "blitz": 0.27058823529411763,
+    "rushers": 4.334117647058823,
+    "box": 6.321688500727802,
     "man": null,
     "coverage": null,
     "dl": null,
-    "blitzRank": 20,
+    "blitzRank": 22,
     "boxRank": 21,
     "front": null,
     "identity": "mid-pack blitz rate"
