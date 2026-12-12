@@ -1,13 +1,13 @@
 {
  "season": 2026,
- "builtAt": "2026-12-10T05:07:19.846Z",
- "throughWeek": 13,
+ "builtAt": "2026-12-12T07:06:45.325Z",
+ "throughWeek": 14,
  "teamCount": 32,
  "sourceNote": "nflverse play-by-play + FTN charting",
  "sources": {
   "pbp": {
    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-   "plays": 23561
+   "plays": 23683
   },
   "ftn": {
    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.csv",
@@ -277,7 +277,7 @@
     "motion": 0.531442663378545,
     "screen": 0.10515021459227468,
     "personnel": null,
-    "proeRank": 12,
+    "proeRank": 11,
     "paRank": 1,
     "motionRank": 25,
     "screenRank": 9,
@@ -515,12 +515,12 @@
    }
   },
   "MIN": {
-   "n": 699,
+   "n": 763,
    "off": {
-    "passRate": 0.5994277539341917,
-    "proe": 0.014663596957314413,
-    "shotgun": 0.5908440629470673,
-    "noHuddle": 0.06866952789699571,
+    "passRate": 0.601572739187418,
+    "proe": 0.015166972939603675,
+    "shotgun": 0.5766710353866317,
+    "noHuddle": 0.06290956749672345,
     "pa": 0.3198090692124105,
     "motion": 0.5393419170243204,
     "screen": 0.10739856801909307,
@@ -529,7 +529,7 @@
     "paRank": 2,
     "motionRank": 24,
     "screenRank": 7,
-    "shotgunRank": 22,
+    "shotgunRank": 23,
     "identity": "balanced, mixed gun/under-center, play-action heavy, screen-heavy"
    },
    "def": {
@@ -591,7 +591,7 @@
     "paRank": 19,
     "motionRank": 4,
     "screenRank": 22,
-    "shotgunRank": 23,
+    "shotgunRank": 22,
     "identity": "run-first, mixed gun/under-center, motion-heavy"
    },
    "def": {
@@ -670,17 +670,17 @@
    }
   },
   "NE": {
-   "n": 710,
+   "n": 768,
    "off": {
-    "passRate": 0.5957746478873239,
-    "proe": 0.0010653057148758984,
-    "shotgun": 0.6056338028169014,
-    "noHuddle": 0.011267605633802818,
+    "passRate": 0.5989583333333334,
+    "proe": -0.0033724404638632906,
+    "shotgun": 0.6041666666666666,
+    "noHuddle": 0.01171875,
     "pa": 0.20094562647754138,
     "motion": 0.5802816901408451,
     "screen": 0.07092198581560284,
     "personnel": null,
-    "proeRank": 11,
+    "proeRank": 13,
     "paRank": 24,
     "motionRank": 15,
     "screenRank": 23,
@@ -711,7 +711,7 @@
     "motion": 0.5522193211488251,
     "screen": 0.08525345622119816,
     "personnel": null,
-    "proeRank": 13,
+    "proeRank": 12,
     "paRank": 3,
     "motionRank": 22,
     "screenRank": 18,
